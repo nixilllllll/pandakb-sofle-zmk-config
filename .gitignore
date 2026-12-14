@@ -1,3 +1,18 @@
 .zmk/
 docs/superpowers/
 .superpowers/
+
+# West workspace
+/.west/
+/zmk/
+/zephyr/
+/modules/
+/bootloader/
+/tools/
+
+# Build artifacts
+/build/
+
+# Nix
+/result
+/.direnv/
