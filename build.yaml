@@ -1,13 +1,5 @@
 include:
   - board: nice_nano_v2
     shield: Sofle_L
-    artifact_name: Sofle_L
-
-  - board: nice_nano_v2
-    shield: Sofle_R
-    artifact_name: Sofle_R
-
-  - board: nice_nano_v2
-    shield: settings_reset
-
-     
+    snippet: zmk_usb_logging
+    artifact-name: Sofle_L_debug
